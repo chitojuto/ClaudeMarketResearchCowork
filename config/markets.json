@@ -1,0 +1,7 @@
+ {
+    "default": "housing_market",
+    "markets": [
+      { "id": "housing_market",  "dir": "housing", "file_prefix": ["housing_data"], "label": "주택시장" },
+      { "id": "economic_market", "dir": "eco",     "file_prefix": ["eco_data"],     "label": "거시시장" }
+    ]
+  }

@@ -1,0 +1,75 @@
+{
+  "run_id": "2026-08",
+  "market": "housing_market",
+  "inputs": {
+    "prefix": "housing_data",
+    "data_file": "inputs/data/housing_data.xlsx",
+    "data_file_original": "inputs/data/housing_data.xlsm",
+    "data_hash": "sha256:dddff7847cdd419ed21f23b2f7865ba52494218f3c7059080e3504d8c340d7ad",
+    "data_hash_original": "sha256:5082c7c73d47eb944e74ae6d986d83a413a1eef4dd2e1aed87165c7a0c684611",
+    "slides": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "meta_file": "prompts/market/housing/meta.md",
+    "meta_hash": "sha256:3a0179d131ccf5e74150610eb8cd1734ce2af54ca9e868550c21dff0fc1b1f69",
+    "metrics_note": "청약 1~7月 누계 지표(m_s016~m_s021) 추가 — scripts/_scratch/_tmp_append_metrics3.py"
+  },
+  "stages": {
+    "data": {
+      "status": "done",
+      "updated_at": "2026-08-12T14:34:16+09:00",
+      "version": 1
+    },
+    "analysis": {
+      "status": "done",
+      "updated_at": "2026-08-12T14:34:16+09:00",
+      "version": 1
+    },
+    "search": {
+      "status": "done",
+      "updated_at": "2026-08-12T20:20:00+09:00",
+      "version": 4,
+      "partial_rerun": [
+        "page 11 — 광주 남구 하락 원인(반도체 호재 반영 범위·시점)",
+        "page 17 — 일본 지수 공표 지연 원인 + 미·일 금리·물가 대비"
+      ]
+    },
+    "summary": {
+      "status": "done",
+      "updated_at": "2026-08-12T20:20:00+09:00",
+      "version": 7
+    }
+  },
+  "last_verification": {
+    "passed": true,
+    "unmatched_numbers": [],
+    "checked_numbers": 233
+  },
+  "counts": {
+    "pages": 15,
+    "charts": 64,
+    "quantitative_analysis": 64,
+    "search_tasks": 15,
+    "research_results": 15,
+    "discrepancies": 7,
+    "warnings": 9
+  },
+  "archive": {
+    "path": "inputs/_archive/2026-08",
+    "applied": true
+  }
+}
