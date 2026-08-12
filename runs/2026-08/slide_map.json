@@ -1,0 +1,1302 @@
+{
+  "run_id": "2026-08",
+  "market": "housing_market",
+  "prefix": "housing_data",
+  "meta_file": "prompts/market/housing/meta.md",
+  "generated_at": "2026-08-12T05:11:07+00:00",
+  "pages": [
+    {
+      "page": 3,
+      "file": "inputs/slides/housing_data_Page3.png",
+      "page_title": "아파트 매매 (거래량)",
+      "charts": [
+        {
+          "chart_id": "P3-C1",
+          "position": "좌측 상단",
+          "title": "아파트매매거래량",
+          "series": [
+            {
+              "name": "수도권",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 막대"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "5년평균",
+              "style": "빨간색 점선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P3-C2",
+          "position": "우측 상단",
+          "title": "서울 아파트 매매거래량",
+          "series": [
+            {
+              "name": "강남3구",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            },
+            {
+              "name": "강남3구(%)",
+              "style": "초록색 점선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P3-C3",
+          "position": "좌측 하단",
+          "title": "매입자 거주지별, 서울",
+          "series": [
+            {
+              "name": "구內",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "서울內",
+              "style": "회색 막대"
+            },
+            {
+              "name": "서울外",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "서울外(%)",
+              "style": "초록색 점선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P3-C4",
+          "position": "우측 하단",
+          "title": "연령대별, 서울",
+          "series": [
+            {
+              "name": "30대 이하",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "40~60대",
+              "style": "회색 막대"
+            },
+            {
+              "name": "70대 이상",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "30대 이하(%)",
+              "style": "초록색 점선"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "file": "inputs/slides/housing_data_Page4.png",
+      "page_title": "아파트 매매 (가격)",
+      "charts": [
+        {
+          "chart_id": "P4-C1",
+          "position": "좌측 상단",
+          "title": "아파트매매가(MoM)",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 점선"
+            },
+            {
+              "name": "수도권",
+              "style": "주황색 선"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 선"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P4-C2",
+          "position": "우측 상단",
+          "title": "아파트매매가(YoY)",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 점선"
+            },
+            {
+              "name": "수도권",
+              "style": "주황색 선"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 선"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P4-C3",
+          "position": "좌측 하단",
+          "title": "아파트가격지수",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 선"
+            },
+            {
+              "name": "수도권",
+              "style": "주황색 선"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 선"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P4-C4",
+          "position": "우측 하단",
+          "title": "'26년 연간 변동률",
+          "series": [
+            {
+              "name": "각 시도별 변동률",
+              "style": "연두색 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "file": "inputs/slides/housing_data_Page5.png",
+      "page_title": "아파트 전세",
+      "charts": [
+        {
+          "chart_id": "P5-C1",
+          "position": "좌측 상단",
+          "title": "아파트전세가(MoM)",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 점선"
+            },
+            {
+              "name": "수도권",
+              "style": "주황색 선"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 선"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P5-C2",
+          "position": "우측 상단",
+          "title": "아파트전세가(YoY)",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 점선"
+            },
+            {
+              "name": "수도권",
+              "style": "주황색 선"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 선"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P5-C3",
+          "position": "좌측 하단",
+          "title": "전세가율",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 점선"
+            },
+            {
+              "name": "수도권",
+              "style": "주황색 선"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 선"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 선"
+            },
+            {
+              "name": "서울",
+              "style": "초록색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P5-C4",
+          "position": "우측 하단",
+          "title": "'25년 누적변동률",
+          "series": [
+            {
+              "name": "각 시도별 누적변동률",
+              "style": "연두색 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "file": "inputs/slides/housing_data_Page6.png",
+      "page_title": "심리지수 (가격전망 CSI, 소비심리지수)",
+      "charts": [
+        {
+          "chart_id": "P6-C1",
+          "position": "좌측 상단",
+          "title": "주택가격전망 CSI",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 선"
+            },
+            {
+              "name": "서울",
+              "style": "주황색 선"
+            },
+            {
+              "name": "광역시",
+              "style": "회색 선"
+            },
+            {
+              "name": "기타도시",
+              "style": "노란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P6-C2",
+          "position": "우측 상단",
+          "title": "주택매매시장 소비심리지수",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 선"
+            },
+            {
+              "name": "서울",
+              "style": "주황색 선"
+            },
+            {
+              "name": "경기",
+              "style": "회색 선"
+            },
+            {
+              "name": "인천",
+              "style": "노란색 선"
+            },
+            {
+              "name": "부산",
+              "style": "진파란색 선"
+            },
+            {
+              "name": "울산",
+              "style": "초록색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P6-C3",
+          "position": "좌측 하단",
+          "title": "연령별 주택가격전망 CSI",
+          "series": [
+            {
+              "name": "전체",
+              "style": "파란색 선"
+            },
+            {
+              "name": "40세 미만",
+              "style": "주황색 선"
+            },
+            {
+              "name": "40대",
+              "style": "회색 선"
+            },
+            {
+              "name": "50대",
+              "style": "노란색 선"
+            },
+            {
+              "name": "60대",
+              "style": "진파란색 선"
+            },
+            {
+              "name": "70세 이상",
+              "style": "초록색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P6-C4",
+          "position": "우측 하단",
+          "title": "주택전세시장 소비심리지수",
+          "series": [
+            {
+              "name": "전국",
+              "style": "파란색 선"
+            },
+            {
+              "name": "서울",
+              "style": "주황색 선"
+            },
+            {
+              "name": "경기",
+              "style": "회색 선"
+            },
+            {
+              "name": "인천",
+              "style": "노란색 선"
+            },
+            {
+              "name": "부산",
+              "style": "진파란색 선"
+            },
+            {
+              "name": "울산",
+              "style": "초록색 선"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "file": "inputs/slides/housing_data_Page7.png",
+      "page_title": "공급 (인허가, 분양, 입주)",
+      "charts": [
+        {
+          "chart_id": "P7-C1",
+          "position": "좌측 상단",
+          "title": "주택인허가",
+          "series": [
+            {
+              "name": "수도권",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 막대"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P7-C2",
+          "position": "우측 상단",
+          "title": "아파트분양&입주",
+          "series": [
+            {
+              "name": "분양",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "입주",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P7-C3",
+          "position": "좌측 하단",
+          "title": "아파트분양",
+          "series": [
+            {
+              "name": "수도권",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 막대"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P7-C4",
+          "position": "우측 하단",
+          "title": "아파트입주",
+          "series": [
+            {
+              "name": "수도권",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 막대"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "file": "inputs/slides/housing_data_Page8.png",
+      "page_title": "청약 및 미분양",
+      "charts": [
+        {
+          "chart_id": "P8-C1",
+          "position": "좌측 상단",
+          "title": "1순위청약자수",
+          "series": [
+            {
+              "name": "수도권",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 막대"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P8-C2",
+          "position": "우측 상단",
+          "title": "1순위경쟁률",
+          "series": [
+            {
+              "name": "일반공급",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "1순위청약자수",
+              "style": "회색 막대"
+            },
+            {
+              "name": "1순위경쟁률(右)",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P8-C3",
+          "position": "좌측 하단",
+          "title": "N 월 주요 청약결과",
+          "series": [
+            {
+              "name": "주요 단지별 청약결과",
+              "style": "데이터 표"
+            }
+          ]
+        },
+        {
+          "chart_id": "P8-C4",
+          "position": "우측 하단",
+          "title": "아파트미분양",
+          "series": [
+            {
+              "name": "수도권",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "지방광역시",
+              "style": "회색 막대"
+            },
+            {
+              "name": "기타지방",
+              "style": "노란색 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "file": "inputs/slides/housing_data_Page9.png",
+      "page_title": "지역별 아파트 매매가격 변동률 (서울)",
+      "charts": [
+        {
+          "chart_id": "P9-C1",
+          "position": "좌측",
+          "title": "N월 (MoM) - 서울",
+          "series": [
+            {
+              "name": "자치구별 월간 변동률",
+              "style": "파란색 가로 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P9-C2",
+          "position": "중앙",
+          "title": "'26년 누적(YTD) - 서울",
+          "series": [
+            {
+              "name": "자치구별 누적 변동률",
+              "style": "주황색 가로 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P9-C3",
+          "position": "우측",
+          "title": "최근 1년 (YoY) - 서울",
+          "series": [
+            {
+              "name": "자치구별 연간 변동률",
+              "style": "초록색 가로 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "file": "inputs/slides/housing_data_Page10.png",
+      "page_title": "지역별 아파트 매매가격 변동률 (경기인천)",
+      "charts": [
+        {
+          "chart_id": "P10-C1",
+          "position": "좌측",
+          "title": "N월 (MoM) - 경기인천",
+          "series": [
+            {
+              "name": "시군구별 월간 변동률",
+              "style": "파란색 가로 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P10-C2",
+          "position": "중앙",
+          "title": "'26년 누적(YTD) - 경기인천",
+          "series": [
+            {
+              "name": "시군구별 누적 변동률",
+              "style": "주황색 가로 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P10-C3",
+          "position": "우측",
+          "title": "최근 1년 (YoY) - 경기인천",
+          "series": [
+            {
+              "name": "시군구별 연간 변동률",
+              "style": "초록색 가로 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "file": "inputs/slides/housing_data_Page11.png",
+      "page_title": "지역별 아파트 매매가격 변동률 (지방광역시)",
+      "charts": [
+        {
+          "chart_id": "P11-C1",
+          "position": "좌측",
+          "title": "N월 (MoM) - 지방광역시",
+          "series": [
+            {
+              "name": "시군구별 월간 변동률",
+              "style": "파란색 가로 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P11-C2",
+          "position": "중앙",
+          "title": "'26년 누적(YTD) - 지방광역시",
+          "series": [
+            {
+              "name": "시군구별 누적 변동률",
+              "style": "주황색 가로 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P11-C3",
+          "position": "우측",
+          "title": "최근 1년 (YoY) - 지방광역시",
+          "series": [
+            {
+              "name": "시군구별 연간 변동률",
+              "style": "초록색 가로 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "file": "inputs/slides/housing_data_Page12.png",
+      "page_title": "지역별 아파트 매매가격 변동률 (기타지방)",
+      "charts": [
+        {
+          "chart_id": "P12-C1",
+          "position": "좌측",
+          "title": "N월 (MoM) - 기타지방",
+          "series": [
+            {
+              "name": "시군구별 월간 변동률",
+              "style": "파란색 가로 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P12-C2",
+          "position": "중앙",
+          "title": "'26년 누적(YTD) - 기타지방",
+          "series": [
+            {
+              "name": "시군구별 누적 변동률",
+              "style": "주황색 가로 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P12-C3",
+          "position": "우측",
+          "title": "최근 1년 (YoY) - 기타지방",
+          "series": [
+            {
+              "name": "시군구별 연간 변동률",
+              "style": "초록색 가로 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "file": "inputs/slides/housing_data_Page13.png",
+      "page_title": "지역별 주요 지표현황(서울)",
+      "charts": [
+        {
+          "chart_id": "P13-C1",
+          "position": "좌측 상단",
+          "title": "지역별 가격(YoY) - 서울",
+          "series": [
+            {
+              "name": "서울",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P13-C2",
+          "position": "중앙 상단",
+          "title": "지역별 가격(MoM) - 서울",
+          "series": [
+            {
+              "name": "강남3구-노도강(%p)",
+              "style": "회색 막대"
+            },
+            {
+              "name": "노도강",
+              "style": "파란색 선"
+            },
+            {
+              "name": "강남3구",
+              "style": "주황색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P13-C3",
+          "position": "우측 상단",
+          "title": "지역별 거래량 - 서울",
+          "series": [
+            {
+              "name": "강남구",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "서초구",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "송파구",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P13-C4",
+          "position": "좌측 하단",
+          "title": "지역별 청약결과 - 서울",
+          "series": [
+            {
+              "name": "일반공급",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "1순위청약자수",
+              "style": "회색 막대"
+            },
+            {
+              "name": "1순위경쟁률(右)",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P13-C5",
+          "position": "중앙 하단",
+          "title": "지역별 미분양 - 서울",
+          "series": [
+            {
+              "name": "강남구",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "서초구",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "송파구",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P13-C6",
+          "position": "우측 하단",
+          "title": "지역별 공급물량 - 서울",
+          "series": [
+            {
+              "name": "분양",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "입주",
+              "style": "회색 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "file": "inputs/slides/housing_data_Page14.png",
+      "page_title": "지역별 주요 지표현황(인천)",
+      "charts": [
+        {
+          "chart_id": "P14-C1",
+          "position": "좌측 상단",
+          "title": "지역별 가격(YoY) - 인천",
+          "series": [
+            {
+              "name": "인천",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P14-C2",
+          "position": "중앙 상단",
+          "title": "지역별 가격(MoM) - 인천",
+          "series": [
+            {
+              "name": "연수구",
+              "style": "파란색 선"
+            },
+            {
+              "name": "미추홀구",
+              "style": "주황색 선"
+            },
+            {
+              "name": "남동구",
+              "style": "노란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P14-C3",
+          "position": "우측 상단",
+          "title": "지역별 거래량 - 인천",
+          "series": [
+            {
+              "name": "연수구",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "미추홀구",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "남동구",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P14-C4",
+          "position": "좌측 하단",
+          "title": "지역별 청약결과 - 인천",
+          "series": [
+            {
+              "name": "일반공급",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "1순위청약자수",
+              "style": "회색 막대"
+            },
+            {
+              "name": "1순위경쟁률(右)",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P14-C5",
+          "position": "중앙 하단",
+          "title": "지역별 미분양 - 인천",
+          "series": [
+            {
+              "name": "연수구",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "미추홀구",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "남동구",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P14-C6",
+          "position": "우측 하단",
+          "title": "지역별 공급물량 - 인천",
+          "series": [
+            {
+              "name": "분양",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "입주",
+              "style": "회색 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "file": "inputs/slides/housing_data_Page15.png",
+      "page_title": "지역별 주요 지표현황(경기)",
+      "charts": [
+        {
+          "chart_id": "P15-C1",
+          "position": "좌측 상단",
+          "title": "지역별 가격(YoY) - 경기",
+          "series": [
+            {
+              "name": "경기",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P15-C2",
+          "position": "중앙 상단",
+          "title": "지역별 가격(MoM) - 경기",
+          "series": [
+            {
+              "name": "수원시",
+              "style": "파란색 선"
+            },
+            {
+              "name": "용인시",
+              "style": "주황색 선"
+            },
+            {
+              "name": "성남시",
+              "style": "노란색 선"
+            },
+            {
+              "name": "과천시",
+              "style": "진파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P15-C3",
+          "position": "우측 상단",
+          "title": "지역별 거래량 - 경기",
+          "series": [
+            {
+              "name": "수원시",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "용인시",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "성남시",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "과천시",
+              "style": "진파란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P15-C4",
+          "position": "좌측 하단",
+          "title": "지역별 청약결과 - 경기",
+          "series": [
+            {
+              "name": "일반공급",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "1순위청약자수",
+              "style": "회색 막대"
+            },
+            {
+              "name": "1순위경쟁률(右)",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P15-C5",
+          "position": "중앙 하단",
+          "title": "지역별 미분양 - 경기",
+          "series": [
+            {
+              "name": "수원시",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "용인시",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "성남시",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "과천시",
+              "style": "진파란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P15-C6",
+          "position": "우측 하단",
+          "title": "지역별 공급물량 - 경기",
+          "series": [
+            {
+              "name": "분양",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "입주",
+              "style": "회색 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "file": "inputs/slides/housing_data_Page16.png",
+      "page_title": "지역별 주요 지표현황(부산)",
+      "charts": [
+        {
+          "chart_id": "P16-C1",
+          "position": "좌측 상단",
+          "title": "지역별 가격(YoY) - 부산",
+          "series": [
+            {
+              "name": "부산",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P16-C2",
+          "position": "중앙 상단",
+          "title": "지역별 가격(MoM) - 부산",
+          "series": [
+            {
+              "name": "해운대구",
+              "style": "파란색 선"
+            },
+            {
+              "name": "수영구",
+              "style": "주황색 선"
+            },
+            {
+              "name": "동래구",
+              "style": "노란색 선"
+            },
+            {
+              "name": "사하구",
+              "style": "진파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P16-C3",
+          "position": "우측 상단",
+          "title": "지역별 거래량 - 부산",
+          "series": [
+            {
+              "name": "해운대구",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "수영구",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "동래구",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "사하구",
+              "style": "진파란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P16-C4",
+          "position": "좌측 하단",
+          "title": "지역별 청약결과 - 부산",
+          "series": [
+            {
+              "name": "일반공급",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "1순위청약자수",
+              "style": "회색 막대"
+            },
+            {
+              "name": "1순위경쟁률(右)",
+              "style": "파란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P16-C5",
+          "position": "중앙 하단",
+          "title": "지역별 미분양 - 부산",
+          "series": [
+            {
+              "name": "해운대구",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "수영구",
+              "style": "주황색 막대"
+            },
+            {
+              "name": "동래구",
+              "style": "노란색 막대"
+            },
+            {
+              "name": "사하구",
+              "style": "진파란색 막대"
+            },
+            {
+              "name": "기타",
+              "style": "회색 막대"
+            }
+          ]
+        },
+        {
+          "chart_id": "P16-C6",
+          "position": "우측 하단",
+          "title": "지역별 공급물량 - 부산",
+          "series": [
+            {
+              "name": "분양",
+              "style": "파란색 막대"
+            },
+            {
+              "name": "입주",
+              "style": "회색 막대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "file": "inputs/slides/housing_data_Page17.png",
+      "page_title": "해외 주택가격 (미국, 일본)",
+      "charts": [
+        {
+          "chart_id": "P17-C1",
+          "position": "좌측 상단",
+          "title": "미국 주택가격지수",
+          "series": [
+            {
+              "name": "National Home Price Index",
+              "style": "파란색 선"
+            },
+            {
+              "name": "20-City Composite Home Price Index",
+              "style": "주황색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P17-C2",
+          "position": "우측 상단",
+          "title": "도쿄도 주택가격지수",
+          "series": [
+            {
+              "name": "주택종합",
+              "style": "파란색 선"
+            },
+            {
+              "name": "주택지",
+              "style": "주황색 선"
+            },
+            {
+              "name": "단독주택",
+              "style": "회색 선"
+            },
+            {
+              "name": "맨션",
+              "style": "노란색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P17-C3",
+          "position": "좌측 하단",
+          "title": "미국 주택가격(MoM)",
+          "series": [
+            {
+              "name": "National Home Price Index",
+              "style": "파란색 선"
+            },
+            {
+              "name": "20-City Composite Home Price Index",
+              "style": "주황색 선"
+            }
+          ]
+        },
+        {
+          "chart_id": "P17-C4",
+          "position": "우측 하단",
+          "title": "오사카부 주택가격지수",
+          "series": [
+            {
+              "name": "주택종합",
+              "style": "파란색 선"
+            },
+            {
+              "name": "주택지",
+              "style": "주황색 선"
+            },
+            {
+              "name": "단독주택",
+              "style": "회색 선"
+            },
+            {
+              "name": "맨션",
+              "style": "노란색 선"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": {
+    "slides_without_meta": [],
+    "meta_pages_without_slide": []
+  }
+}

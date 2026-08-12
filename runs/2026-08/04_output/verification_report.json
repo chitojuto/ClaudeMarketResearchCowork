@@ -1,0 +1,2016 @@
+{
+  "files": [
+    {
+      "file": "runs/2026-08/04_output/2026-08_요약문.md",
+      "total_numbers": 60,
+      "matched_count": 60,
+      "unmatched_count": 0,
+      "matched": [
+        {
+          "raw_text": "55,025건",
+          "value": 55025.0,
+          "context": "- '26.6月 전국 아파트 거래량 55,025건, 前月比 +6.7",
+          "source": "metrics.json",
+          "metric_id": "m_0001",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "+6.7%",
+          "value": 6.7,
+          "context": "파트 거래량 55,025건, 前月比 +6.7%이나 前年比 △6.",
+          "source": "metrics.json",
+          "metric_id": "m_0170",
+          "field": "compare_value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "△6.6%",
+          "value": -6.6,
+          "context": "5건, 前月比 +6.7%이나 前年比 △6.6% 감소 - 서울 거",
+          "source": "metrics.json",
+          "metric_id": "m_0003",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "7,742건",
+          "value": 7742.0,
+          "context": "年比 △6.6% 감소 - 서울 거래량 7,742건으로 前月比 △13",
+          "source": "metrics.json",
+          "metric_id": "m_0025",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "△13.5%",
+          "value": -13.5,
+          "context": "서울 거래량 7,742건으로 前月比 △13.5%, 강남3구 비중은",
+          "source": "metrics.json",
+          "metric_id": "m_0026",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "15.3%",
+          "value": 15.3,
+          "context": "前月比 △13.5%, 강남3구 비중은 15.3%까지 확대  ##",
+          "source": "metrics.json",
+          "metric_id": "m_0043",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.81%",
+          "value": 0.81,
+          "context": "아파트 매매가 月間 변동률 수도권 +0.81%로 2個月 연속 상",
+          "source": "metrics.json",
+          "metric_id": "m_0145",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+7.84%",
+          "value": 7.84,
+          "context": "상승폭 확대 - '26年 누적 서울 +7.84%, 광주 △0.40",
+          "source": "metrics.json",
+          "metric_id": "m_0187",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "△0.40%",
+          "value": -0.4,
+          "context": "6年 누적 서울 +7.84%, 광주 △0.40%로 지역 간 격차",
+          "source": "metrics.json",
+          "metric_id": "m_0203",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+4.22%",
+          "value": 4.22,
+          "context": "- '26.7月 전세가 前年比 전국 +4.22%, 수도권 +6.3",
+          "source": "metrics.json",
+          "metric_id": "m_0252",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+6.35%",
+          "value": 6.35,
+          "context": "前年比 전국 +4.22%, 수도권 +6.35%로 상승폭 확대 지",
+          "source": "metrics.json",
+          "metric_id": "m_0258",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "50.4%",
+          "value": 50.4,
+          "context": "상승폭 확대 지속 - 서울 전세가율 50.4%, 前年比 △2.2",
+          "source": "metrics.json",
+          "metric_id": "m_0316",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "△2.2%p",
+          "value": -2.2,
+          "context": "서울 전세가율 50.4%, 前年比 △2.2%p로 매매가 상승 속",
+          "source": "metrics.json",
+          "metric_id": "m_1409",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "17,917호",
+          "value": 17917.0,
+          "context": "공급  - '26.6月 주택 인허가 17,917호로 前年比 △36.",
+          "source": "metrics.json",
+          "metric_id": "m_0454",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "△36.1%",
+          "value": -36.1,
+          "context": "주택 인허가 17,917호로 前年比 △36.1%, 中期 공급 감소",
+          "source": "metrics.json",
+          "metric_id": "m_0456",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "18,754호",
+          "value": 18754.0,
+          "context": "소 우려 - '26.7月 아파트 분양 18,754호로 3個月 연속 감",
+          "source": "metrics.json",
+          "metric_id": "m_0502",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "766호",
+          "value": 766.0,
+          "context": "호로 3個月 연속 감소, 지방광역시는 766호에 그쳐  ## 8",
+          "source": "metrics.json",
+          "metric_id": "m_0514",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "10,605명",
+          "value": 10605.0,
+          "context": "분양  - '26.7月 1순위 청약자 10,605명으로 前年比 △86",
+          "source": "metrics.json",
+          "metric_id": "m_0560",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "△86.2%",
+          "value": -86.2,
+          "context": "위 청약자 10,605명으로 前年比 △86.2%, 경쟁률 1.9대",
+          "source": "metrics.json",
+          "metric_id": "m_0562",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "1.9대",
+          "value": 1.9,
+          "context": "5명으로 前年比 △86.2%, 경쟁률 1.9대1까지 하락 - '",
+          "source": "metrics.json",
+          "metric_id": "m_0282",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "67,464호",
+          "value": 67464.0,
+          "context": "대1까지 하락 - '26.6月 미분양 67,464호로 2個月 연속 증",
+          "source": "metrics.json",
+          "metric_id": "m_0536",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "+34.7%",
+          "value": 34.7,
+          "context": "2個月 연속 증가, 수도권은 前年比 +34.7% 급증  ## 9페",
+          "source": "metrics.json",
+          "metric_id": "m_0544",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "+2.08%",
+          "value": 2.08,
+          "context": "26.7月 서울 月間 변동률 중랑구 +2.08%, 강북구 +2.0",
+          "source": "metrics.json",
+          "metric_id": "m_0762",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+2.01%",
+          "value": 2.01,
+          "context": "변동률 중랑구 +2.08%, 강북구 +2.01%로 외곽이 상승 주",
+          "source": "metrics.json",
+          "metric_id": "m_0321",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.17%",
+          "value": 0.17,
+          "context": "1%로 외곽이 상승 주도 - 서초구 +0.17%, 강남구 +0.3",
+          "source": "metrics.json",
+          "metric_id": "m_0738",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.30%",
+          "value": 0.3,
+          "context": "도 - 서초구 +0.17%, 강남구 +0.30%로 상급지가 하위권",
+          "source": "metrics.json",
+          "metric_id": "m_0740",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+3.08%",
+          "value": 3.08,
+          "context": "격 변동률  - '26.7月 화성시 +3.08%로 전국 최고, 광",
+          "source": "metrics.json",
+          "metric_id": "m_0893",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+2.52%",
+          "value": 2.52,
+          "context": "+3.08%로 전국 최고, 광명시 +2.52%, 구리시 +2.2",
+          "source": "metrics.json",
+          "metric_id": "m_0892",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+2.29%",
+          "value": 2.29,
+          "context": "최고, 광명시 +2.52%, 구리시 +2.29% 順 - '26年",
+          "source": "metrics.json",
+          "metric_id": "m_0891",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+16.11%",
+          "value": 16.11,
+          "context": "29% 順 - '26年 누적 광명시 +16.11%인 반면 이천시 △",
+          "source": "metrics.json",
+          "metric_id": "m_0991",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "△5.98%",
+          "value": -5.98,
+          "context": "광명시 +16.11%인 반면 이천시 △5.98%로 京畿 內 격차",
+          "source": "metrics.json",
+          "metric_id": "m_0901",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.63%",
+          "value": 0.63,
+          "context": "변동률  - '26.7月 대구 중구 +0.63%, 울산 울주군 +",
+          "source": "metrics.json",
+          "metric_id": "m_1077",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.51%",
+          "value": 0.51,
+          "context": "구 중구 +0.63%, 울산 울주군 +0.51%로 상승, 대구 북",
+          "source": "metrics.json",
+          "metric_id": "m_1076",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "△0.49%",
+          "value": -0.49,
+          "context": "군 +0.51%로 상승, 대구 북구 △0.49% - '26年 누적",
+          "source": "metrics.json",
+          "metric_id": "m_1039",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+4.09%",
+          "value": 4.09,
+          "context": "49% - '26年 누적 울산 남구 +4.09%, 광주 남구 △3",
+          "source": "metrics.json",
+          "metric_id": "m_1192",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "△3.38%",
+          "value": -3.38,
+          "context": "울산 남구 +4.09%, 광주 남구 △3.38%로 산업경기 따라",
+          "source": "metrics.json",
+          "metric_id": "m_1078",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.70%",
+          "value": 0.7,
+          "context": "동률  - '26.7月 경남 진주시 +0.70%, 전북 전주시 +",
+          "source": "metrics.json",
+          "metric_id": "m_0313",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.50%",
+          "value": 0.5,
+          "context": "진주시 +0.70%, 전북 전주시 +0.50%로 상승세 유지 -",
+          "source": "metrics.json",
+          "metric_id": "m_1264",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+9.51%",
+          "value": 9.51,
+          "context": "세 유지 - 最近 1年 경북 안동시 +9.51%로 최고, 신축 공",
+          "source": "metrics.json",
+          "metric_id": "m_1393",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+14.07%",
+          "value": 14.07,
+          "context": "현황  - '26.7月 서울 前年比 +14.07%, 前月 +14.3",
+          "source": "metrics.json",
+          "metric_id": "m_1394",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+14.33%",
+          "value": 14.33,
+          "context": "서울 前年比 +14.07%, 前月 +14.33% 對比 2個月 연속",
+          "source": "metrics.json",
+          "metric_id": "m_1395",
+          "field": "compare_value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+1.55%",
+          "value": 1.55,
+          "context": "對比 2個月 연속 둔화 - 노도강 +1.55% vs 강남3구 +",
+          "source": "metrics.json",
+          "metric_id": "m_1406",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.43%",
+          "value": 0.43,
+          "context": "노도강 +1.55% vs 강남3구 +0.43%, 격차 △1.12",
+          "source": "metrics.json",
+          "metric_id": "m_0047",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "△1.12%p",
+          "value": -1.12,
+          "context": "vs 강남3구 +0.43%, 격차 △1.12%p로 前月보다 확대",
+          "source": "metrics.json",
+          "metric_id": "m_1418",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.15%",
+          "value": 0.15,
+          "context": "현황  - '26.7月 인천 前年比 +0.15%로 사실상 보합,",
+          "source": "metrics.json",
+          "metric_id": "m_0874",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+0.04%",
+          "value": 0.04,
+          "context": "+0.15%로 사실상 보합, 月間은 +0.04%로 상승 전환 -",
+          "source": "metrics.json",
+          "metric_id": "m_0198",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "4,204호",
+          "value": 4204.0,
+          "context": "승 전환 - '26.6月 인천 미분양 4,204호로 前年比 +130",
+          "source": "metrics.json",
+          "metric_id": "m_1587",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "+130.4%",
+          "value": 130.4,
+          "context": "인천 미분양 4,204호로 前年比 +130.4%, 미추홀구 864",
+          "source": "metrics.json",
+          "metric_id": "m_0396",
+          "field": "compare_value",
+          "context_match": false
+        },
+        {
+          "raw_text": "864호",
+          "value": 864.0,
+          "context": "호로 前年比 +130.4%, 미추홀구 864호로 집중  ## 1",
+          "source": "metrics.json",
+          "metric_id": "m_1599",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "+5.31%",
+          "value": 5.31,
+          "context": "현황  - '26.7月 경기 前年比 +5.31%로 10個月 연속",
+          "source": "metrics.json",
+          "metric_id": "m_1645",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "+1.84%",
+          "value": 1.84,
+          "context": "10個月 연속 상승폭 확대, 수원시 +1.84% - '26.6月",
+          "source": "metrics.json",
+          "metric_id": "m_0890",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "19,594건",
+          "value": 19594.0,
+          "context": "+1.84% - '26.6月 거래량 19,594건으로 前月比 +14",
+          "source": "metrics.json",
+          "metric_id": "m_1681",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "+14.8%",
+          "value": 14.8,
+          "context": "月 거래량 19,594건으로 前月比 +14.8%이나 미분양도 13",
+          "source": "metrics.json",
+          "metric_id": "m_1682",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "13,553호",
+          "value": 13553.0,
+          "context": "으로 前月比 +14.8%이나 미분양도 13,553호로 증가  ## 1",
+          "source": "metrics.json",
+          "metric_id": "m_1717",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "+0.12%",
+          "value": 0.12,
+          "context": "현황  - '26.7月 부산 前年比 +0.12%로 45個月 만에",
+          "source": "metrics.json",
+          "metric_id": "m_1067",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "8,071호",
+          "value": 8071.0,
+          "context": "복 초기 국면 - '26.6月 미분양 8,071호로 2個月 연속 감",
+          "source": "metrics.json",
+          "metric_id": "m_1853",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "+50.2%",
+          "value": 50.2,
+          "context": "로 2個月 연속 감소하나 前年比로는 +50.2% 많아  ## 17",
+          "source": "metrics.json",
+          "metric_id": "m_1855",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "△0.05%",
+          "value": -0.05,
+          "context": "- '26.5月 미국 주택가격 月間 △0.05%로 3個月 연속 하",
+          "source": "metrics.json",
+          "metric_id": "m_0153",
+          "field": "compare_value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "+9.7%",
+          "value": 9.7,
+          "context": "2月 도쿄 맨션 234.8로 前年比 +9.7%, 오사카는 +13",
+          "source": "metrics.json",
+          "metric_id": "m_1955",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "+13.0%",
+          "value": 13.0,
+          "context": ".8로 前年比 +9.7%, 오사카는 +13.0%로 공급 부족 반영",
+          "source": "metrics.json",
+          "metric_id": "m_0221",
+          "field": "value",
+          "context_match": false
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "file": "runs/2026-08/04_output/2026-08_발표원고.md",
+      "total_numbers": 162,
+      "matched_count": 162,
+      "unmatched_count": 0,
+      "matched": [
+        {
+          "raw_text": "55,025건",
+          "value": 55025.0,
+          "context": "가 수도권인데요, 6월 전국 거래량은 55,025건으로 전월 대비 6",
+          "source": "metrics.json",
+          "metric_id": "m_0001",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "6.7%",
+          "value": 6.7,
+          "context": "거래량은 55,025건으로 전월 대비 6.7% 늘었습니다. 다만",
+          "source": "metrics.json",
+          "metric_id": "m_0002",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "58,892건",
+          "value": 58892.0,
+          "context": "6.7% 늘었습니다. 다만 전년 동월 58,892건과 비교하면 적고,",
+          "source": "metrics.json",
+          "metric_id": "m_0003",
+          "field": "compare_value",
+          "context_match": false
+        },
+        {
+          "raw_text": "39,664건",
+          "value": 39664.0,
+          "context": "비교하면 적고, 최근 60개월 평균 39,664건보다는 38.7%",
+          "source": "metrics.json",
+          "metric_id": "m_s009",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "38.7%",
+          "value": 38.7,
+          "context": "근 60개월 평균 39,664건보다는 38.7% 많은 수준입니다.",
+          "source": "metrics.json",
+          "metric_id": "m_s010",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "7,742건",
+          "value": 7742.0,
+          "context": "울 아파트 매매거래량을 보시면 서울은 7,742건으로 전월 8,94",
+          "source": "metrics.json",
+          "metric_id": "m_0025",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "8,946건",
+          "value": 8946.0,
+          "context": "보시면 서울은 7,742건으로 전월 8,946건, 전년 동월 10",
+          "source": "metrics.json",
+          "metric_id": "m_0026",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "10,814건",
+          "value": 10814.0,
+          "context": "건으로 전월 8,946건, 전년 동월 10,814건에서 크게 줄어 전",
+          "source": "metrics.json",
+          "metric_id": "m_0027",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "15.3%",
+          "value": 15.3,
+          "context": "그런데 초록색 점선인 강남3구 비중은 15.3%로 전년 동월 8.",
+          "source": "metrics.json",
+          "metric_id": "m_0043",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "8.6%",
+          "value": 8.6,
+          "context": "남3구 비중은 15.3%로 전년 동월 8.6%보다 크게 높아졌습",
+          "source": "metrics.json",
+          "metric_id": "m_0045",
+          "field": "compare_value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "1,065건",
+          "value": 1065.0,
+          "context": "표 이후 강남3구 매물이 일주일 만에 1,065건 늘었지만 같은 기",
+          "source": "search.json",
+          "topic": "서울 아파트 거래량 급감 속 강남3구 거래 비중 확대(15.3%) 배경",
+          "field": "findings"
+        },
+        {
+          "raw_text": "67건",
+          "value": 67.0,
+          "context": "만 같은 기간 토지거래계약허가 신청은 67건으로 전주 110건",
+          "source": "metrics.json",
+          "metric_id": "m_0124",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "110건",
+          "value": 110.0,
+          "context": "지거래계약허가 신청은 67건으로 전주 110건보다 39.1% 줄",
+          "source": "metrics.json",
+          "metric_id": "m_0208",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "39.1%",
+          "value": 39.1,
+          "context": "신청은 67건으로 전주 110건보다 39.1% 줄었다는 점을 함",
+          "source": "search.json",
+          "topic": "서울 아파트 거래량 급감 속 강남3구 거래 비중 확대(15.3%) 배경",
+          "field": "findings"
+        },
+        {
+          "raw_text": "16.8%",
+          "value": 16.8,
+          "context": "측 하단을 보시면 서울外 매입 비중은 16.8%로 4개월 연속 낮",
+          "source": "metrics.json",
+          "metric_id": "m_0073",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "42.5%",
+          "value": 42.5,
+          "context": "낮아졌고, 삼십대 이하 매수 비중은 42.5%로 전년 동월보다",
+          "source": "metrics.json",
+          "metric_id": "m_0109",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "8.0%p",
+          "value": 8.0,
+          "context": "수 비중은 42.5%로 전년 동월보다 8.0%p 높습니다. 대출",
+          "source": "metrics.json",
+          "metric_id": "m_0111",
+          "field": "delta_abs*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.81%",
+          "value": 0.81,
+          "context": "이 수도권인데요, 7월 월간 변동률은 0.81%로 전월 0.68%",
+          "source": "metrics.json",
+          "metric_id": "m_0145",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.68%",
+          "value": 0.68,
+          "context": "7월 월간 변동률은 0.81%로 전월 0.68%보다 상승폭이 커지",
+          "source": "metrics.json",
+          "metric_id": "m_0236",
+          "field": "delta_abs*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.41%",
+          "value": 0.41,
+          "context": "며 2개월 연속 확대됐습니다. 전국은 0.41%인 반면 회색 선인",
+          "source": "metrics.json",
+          "metric_id": "m_0139",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.02%",
+          "value": 0.02,
+          "context": "41%인 반면 회색 선인 지방광역시는 0.02% 하락해 방향이 갈",
+          "source": "metrics.json",
+          "metric_id": "m_0139",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "7.08%",
+          "value": 7.08,
+          "context": "상단 전년 대비 지표에서도 수도권은 7.08%로 10개월 연속",
+          "source": "metrics.json",
+          "metric_id": "m_0123",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.06%",
+          "value": 0.06,
+          "context": "속 상승폭이 확대된 반면 지방광역시는 0.06% 하락으로 여전히",
+          "source": "metrics.json",
+          "metric_id": "m_0169",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "7.84%",
+          "value": 7.84,
+          "context": "'26년 연간 변동률을 보시면 서울이 7.84%로 2위 경기 1.",
+          "source": "metrics.json",
+          "metric_id": "m_0187",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "1.49%",
+          "value": 1.49,
+          "context": "보시면 서울이 7.84%로 2위 경기 1.49%의 다섯 배를 넘고",
+          "source": "metrics.json",
+          "metric_id": "m_0188",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.40%",
+          "value": 0.4,
+          "context": "1.49%의 다섯 배를 넘고, 광주는 0.40% 하락해 지역 간",
+          "source": "metrics.json",
+          "metric_id": "m_0077",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.53%",
+          "value": 0.53,
+          "context": "다. 7월 전세가 월간 변동률은 전국 0.53%, 수도권 0.93",
+          "source": "metrics.json",
+          "metric_id": "m_0228",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.93%",
+          "value": 0.93,
+          "context": "간 변동률은 전국 0.53%, 수도권 0.93%로 상승세가 이어졌",
+          "source": "metrics.json",
+          "metric_id": "m_0234",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "4.22%",
+          "value": 4.22,
+          "context": "졌고, 우측 상단 전년 대비로는 전국 4.22%로 9개월 연속,",
+          "source": "metrics.json",
+          "metric_id": "m_0206",
+          "field": "delta_abs",
+          "context_match": true
+        },
+        {
+          "raw_text": "6.35%",
+          "value": 6.35,
+          "context": "국 4.22%로 9개월 연속, 수도권 6.35%로 8개월 연속 상",
+          "source": "metrics.json",
+          "metric_id": "m_0258",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "10,690가구",
+          "value": 10690.0,
+          "context": "터 5월까지 서울 아파트 입주 물량은 10,690가구로 전년 동기 20",
+          "source": "search.json",
+          "topic": "전세가격 상승폭 확대와 서울 전세가율 50.4% 하락의 동시 발생",
+          "field": "findings"
+        },
+        {
+          "raw_text": "20,702가구",
+          "value": 20702.0,
+          "context": "물량은 10,690가구로 전년 동기 20,702가구보다 48.4% 적",
+          "source": "search.json",
+          "topic": "전세가격 상승폭 확대와 서울 전세가율 50.4% 하락의 동시 발생",
+          "field": "findings"
+        },
+        {
+          "raw_text": "48.4%",
+          "value": 48.4,
+          "context": "가구로 전년 동기 20,702가구보다 48.4% 적었고, 7월 서",
+          "source": "search.json",
+          "topic": "전세가격 상승폭 확대와 서울 전세가율 50.4% 하락의 동시 발생",
+          "field": "findings"
+        },
+        {
+          "raw_text": "458만원",
+          "value": 458.0,
+          "context": ", 7월 서울 평균 전세보증금은 7억458만원으로 사상 처음 7",
+          "source": "metrics.json",
+          "metric_id": "m_1609",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "7억원",
+          "value": 7.0,
+          "context": "보증금은 7억458만원으로 사상 처음 7억원을 넘었습니다. 좌",
+          "source": "metrics.json",
+          "metric_id": "m_0787",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "68.8%",
+          "value": 68.8,
+          "context": "좌측 하단 전세가율을 보시면 전국은 68.8%로 4개월 연속 올",
+          "source": "metrics.json",
+          "metric_id": "m_0292",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "50.4%",
+          "value": 50.4,
+          "context": "연속 올랐지만, 초록색 선인 서울은 50.4%로 전년 동월보다",
+          "source": "metrics.json",
+          "metric_id": "m_0316",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "2.2%p",
+          "value": 2.2,
+          "context": "인 서울은 50.4%로 전년 동월보다 2.2%p 낮습니다. 전세가",
+          "source": "metrics.json",
+          "metric_id": "m_0272",
+          "field": "delta_abs*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "17,917호",
+          "value": 17917.0,
+          "context": "주택인허가입니다. 6월 인허가는 전국 17,917호로 전월 19,32",
+          "source": "metrics.json",
+          "metric_id": "m_0454",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "19,323호",
+          "value": 19323.0,
+          "context": "인허가는 전국 17,917호로 전월 19,323호, 전년 동월 28",
+          "source": "metrics.json",
+          "metric_id": "m_0455",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "28,018호",
+          "value": 28018.0,
+          "context": "호로 전월 19,323호, 전년 동월 28,018호에서 큰 폭으로 줄",
+          "source": "metrics.json",
+          "metric_id": "m_0456",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "10,181호",
+          "value": 10181.0,
+          "context": "줄었습니다. 주황색 막대인 수도권이 10,181호로 전월 14,15",
+          "source": "metrics.json",
+          "metric_id": "m_0460",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "14,152호",
+          "value": 14152.0,
+          "context": "막대인 수도권이 10,181호로 전월 14,152호에서 급감한 것이",
+          "source": "metrics.json",
+          "metric_id": "m_0461",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "18,754호",
+          "value": 18754.0,
+          "context": "하단 아파트분양을 보시면 7월 분양은 18,754호로 3개월 연속 줄",
+          "source": "metrics.json",
+          "metric_id": "m_0502",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "766호",
+          "value": 766.0,
+          "context": "로 3개월 연속 줄었고, 지방광역시는 766호로 전년 동월 7,",
+          "source": "metrics.json",
+          "metric_id": "m_0514",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "7,447호",
+          "value": 7447.0,
+          "context": ", 지방광역시는 766호로 전년 동월 7,447호에서 크게 감소했습",
+          "source": "metrics.json",
+          "metric_id": "m_0516",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "24.0%",
+          "value": 24.0,
+          "context": "3월 누계 인허가는 전년 동기 대비 24.0% 감소한 상태입니다",
+          "source": "metrics.json",
+          "metric_id": "m_0330",
+          "field": "delta_abs",
+          "context_match": false
+        },
+        {
+          "raw_text": "313,462호",
+          "value": 313462.0,
+          "context": "트분양&입주를 보시면 '26년 분양은 313,462호, 입주는 197,",
+          "source": "metrics.json",
+          "metric_id": "m_0527",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "197,488호",
+          "value": 197488.0,
+          "context": "6년 분양은 313,462호, 입주는 197,488호인데 '27년 분양",
+          "source": "metrics.json",
+          "metric_id": "m_s002",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "17,674호",
+          "value": 17674.0,
+          "context": "197,488호인데 '27년 분양은 17,674호로 급감합니다. 지",
+          "source": "metrics.json",
+          "metric_id": "m_0526",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "10,605명",
+          "value": 10605.0,
+          "context": "수입니다. 7월 전국 1순위 청약자는 10,605명으로 전월 29,3",
+          "source": "metrics.json",
+          "metric_id": "m_0560",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "29,394명",
+          "value": 29394.0,
+          "context": "순위 청약자는 10,605명으로 전월 29,394명, 전년 동월 76",
+          "source": "metrics.json",
+          "metric_id": "m_0561",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "76,585명",
+          "value": 76585.0,
+          "context": "으로 전월 29,394명, 전년 동월 76,585명에서 급감했습니다.",
+          "source": "metrics.json",
+          "metric_id": "m_0562",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "1.9대",
+          "value": 1.9,
+          "context": "경쟁률을 보시면 파란색 선인 경쟁률은 1.9대1로 전월 2.4대",
+          "source": "metrics.json",
+          "metric_id": "m_0584",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "2.4대",
+          "value": 2.4,
+          "context": "란색 선인 경쟁률은 1.9대1로 전월 2.4대1보다 낮아졌는데요",
+          "source": "metrics.json",
+          "metric_id": "m_0389",
+          "field": "delta_abs",
+          "context_match": false
+        },
+        {
+          "raw_text": "5,498호",
+          "value": 5498.0,
+          "context": "낮아졌는데요, 일반공급 물량 자체가 5,498호로 전월 12,50",
+          "source": "metrics.json",
+          "metric_id": "m_0590",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "12,502호",
+          "value": 12502.0,
+          "context": "공급 물량 자체가 5,498호로 전월 12,502호에서 줄어든 영향이",
+          "source": "metrics.json",
+          "metric_id": "m_0591",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "5.9대",
+          "value": 5.9,
+          "context": "국적으로도 6월 1순위 평균 경쟁률이 5.9대1로 35개월 만의",
+          "source": "metrics.json",
+          "metric_id": "m_0538",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "34호",
+          "value": 34.0,
+          "context": "서울 동작구 상도동 단지는 일반공급 34호에 3,903명이",
+          "source": "metrics.json",
+          "metric_id": "m_0607",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "3,903명",
+          "value": 3903.0,
+          "context": "작구 상도동 단지는 일반공급 34호에 3,903명이 몰려 경쟁률 1",
+          "source": "metrics.json",
+          "metric_id": "m_1466",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "114.8대",
+          "value": 114.8,
+          "context": "34호에 3,903명이 몰려 경쟁률 114.8대1을 기록했습니다.",
+          "source": "metrics.json",
+          "metric_id": "m_0609",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "67,464호",
+          "value": 67464.0,
+          "context": "뜻입니다. 우측 하단 아파트미분양은 67,464호로 2개월 연속 늘",
+          "source": "metrics.json",
+          "metric_id": "m_0536",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "18,770호",
+          "value": 18770.0,
+          "context": "2개월 연속 늘었고, 특히 수도권이 18,770호로 전년 동월 대비",
+          "source": "metrics.json",
+          "metric_id": "m_0542",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "34.7%",
+          "value": 34.7,
+          "context": "권이 18,770호로 전년 동월 대비 34.7% 증가한 점은 주의",
+          "source": "metrics.json",
+          "metric_id": "m_0544",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "2.08%",
+          "value": 2.08,
+          "context": "파란색 가로 막대를 보시면 중랑구가 2.08%, 강북구가 2.0",
+          "source": "metrics.json",
+          "metric_id": "m_0762",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "2.01%",
+          "value": 2.01,
+          "context": "보시면 중랑구가 2.08%, 강북구가 2.01%로 가장 높고 성북",
+          "source": "metrics.json",
+          "metric_id": "m_0761",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "1.85%",
+          "value": 1.85,
+          "context": "구가 2.01%로 가장 높고 성북구도 1.85% 올랐습니다. 반면",
+          "source": "metrics.json",
+          "metric_id": "m_0760",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.17%",
+          "value": 0.17,
+          "context": "1.85% 올랐습니다. 반면 서초구는 0.17%, 강남구는 0.3",
+          "source": "metrics.json",
+          "metric_id": "m_0738",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.30%",
+          "value": 0.3,
+          "context": "반면 서초구는 0.17%, 강남구는 0.30%로 하위권에 머물러",
+          "source": "metrics.json",
+          "metric_id": "m_0740",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "15억원",
+          "value": 15.0,
+          "context": "권 규제지역 주택담보대출 한도가 시가 15억원 이하 6억원, 2",
+          "source": "metrics.json",
+          "metric_id": "m_0043",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "6억원",
+          "value": 6.0,
+          "context": "택담보대출 한도가 시가 15억원 이하 6억원, 25억원 초과는",
+          "source": "metrics.json",
+          "metric_id": "m_0258",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "25억원",
+          "value": 25.0,
+          "context": "한도가 시가 15억원 이하 6억원, 25억원 초과는 2억원으로",
+          "source": "metrics.json",
+          "metric_id": "m_0112",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "2억원",
+          "value": 2.0,
+          "context": "5억원 이하 6억원, 25억원 초과는 2억원으로 차등 적용되면",
+          "source": "metrics.json",
+          "metric_id": "m_0114",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "6억원",
+          "value": 6.0,
+          "context": "적용되면서, 한도 축소 영향이 작은 6억원 안팎 중저가 아파",
+          "source": "metrics.json",
+          "metric_id": "m_0258",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "12.99%",
+          "value": 12.99,
+          "context": "께 보시면 '26년 누적은 동대문구가 12.99%로 가장 높고 강남",
+          "source": "metrics.json",
+          "metric_id": "m_0835",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "1.26%",
+          "value": 1.26,
+          "context": "가 12.99%로 가장 높고 강남구는 1.26%로 최하위이며, 최",
+          "source": "metrics.json",
+          "metric_id": "m_0763",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "22.28%",
+          "value": 22.28,
+          "context": "이며, 최근 1년 기준으로도 성동구가 22.28%인 반면 금천구는",
+          "source": "metrics.json",
+          "metric_id": "m_0862",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "3.79%",
+          "value": 3.79,
+          "context": "성동구가 22.28%인 반면 금천구는 3.79%에 그쳤습니다. 고",
+          "source": "metrics.json",
+          "metric_id": "m_0838",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "3.08%",
+          "value": 3.08,
+          "context": ", 7월 월간 변동률입니다. 화성시가 3.08%로 전국 시군구 가",
+          "source": "metrics.json",
+          "metric_id": "m_0893",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "2.52%",
+          "value": 2.52,
+          "context": "국 시군구 가운데 가장 높았고 광명시 2.52%, 구리시 2.29",
+          "source": "metrics.json",
+          "metric_id": "m_0892",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "2.29%",
+          "value": 2.29,
+          "context": "장 높았고 광명시 2.52%, 구리시 2.29%가 뒤를 이었습니다",
+          "source": "metrics.json",
+          "metric_id": "m_0891",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "6.25%",
+          "value": 6.25,
+          "context": ", 세부 행정구역인 동탄구 기준으로는 6.25%까지 올랐습니다.",
+          "source": "metrics.json",
+          "metric_id": "m_0134",
+          "field": "delta_abs*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "16.11%",
+          "value": 16.11,
+          "context": "측을 보시면 '26년 누적은 광명시가 16.11%로 1위, 이천시가",
+          "source": "metrics.json",
+          "metric_id": "m_0991",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "5.98%",
+          "value": 5.98,
+          "context": "명시가 16.11%로 1위, 이천시가 5.98% 하락으로 최하위이",
+          "source": "metrics.json",
+          "metric_id": "m_0681",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "23.59%",
+          "value": 23.59,
+          "context": "위이고 최근 1년 기준으로는 성남시가 23.59%인 반면 이천시는",
+          "source": "metrics.json",
+          "metric_id": "m_1031",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "7.81%",
+          "value": 7.81,
+          "context": "성남시가 23.59%인 반면 이천시는 7.81% 하락해 방향 자체",
+          "source": "metrics.json",
+          "metric_id": "m_0187",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "0.63%",
+          "value": 0.63,
+          "context": "7월 월간 변동률입니다. 대구 중구가 0.63%, 울산 울주군이",
+          "source": "metrics.json",
+          "metric_id": "m_0742",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.51%",
+          "value": 0.51,
+          "context": "구 중구가 0.63%, 울산 울주군이 0.51%로 상승한 반면 대",
+          "source": "metrics.json",
+          "metric_id": "m_0741",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.49%",
+          "value": 0.49,
+          "context": "0.51%로 상승한 반면 대구 북구는 0.49% 하락해 같은 광역",
+          "source": "metrics.json",
+          "metric_id": "m_1076",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "4.09%",
+          "value": 4.09,
+          "context": "'26년 누적을 보시면 울산 남구가 4.09%로 가장 높고 광주",
+          "source": "metrics.json",
+          "metric_id": "m_1192",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "3.38%",
+          "value": 3.38,
+          "context": "4.09%로 가장 높고 광주 남구는 3.38% 하락으로 최하위입",
+          "source": "metrics.json",
+          "metric_id": "m_0164",
+          "field": "compare_value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "6.39%",
+          "value": 6.39,
+          "context": "우측 최근 1년 기준으로도 울산 남구 6.39%와 광주 남구 마이",
+          "source": "metrics.json",
+          "metric_id": "m_1233",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "5.27%",
+          "value": 5.27,
+          "context": "남구 6.39%와 광주 남구 마이너스 5.27%로 같은 구도가 반",
+          "source": "metrics.json",
+          "metric_id": "m_1645",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "0.70%",
+          "value": 0.7,
+          "context": "월 월간 변동률입니다. 경남 진주시가 0.70%, 전북 전주시가",
+          "source": "metrics.json",
+          "metric_id": "m_0883",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.50%",
+          "value": 0.5,
+          "context": "진주시가 0.70%, 전북 전주시가 0.50%로 상승했고 경북",
+          "source": "metrics.json",
+          "metric_id": "m_0741",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.48%",
+          "value": 0.48,
+          "context": "0.50%로 상승했고 경북 포항시는 0.48% 하락했습니다. 우",
+          "source": "metrics.json",
+          "metric_id": "m_1264",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "9.51%",
+          "value": 9.51,
+          "context": "초록색 가로 막대에서 경북 안동시가 9.51%로 기타지방 32개",
+          "source": "metrics.json",
+          "metric_id": "m_1393",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "7.07%",
+          "value": 7.07,
+          "context": "개 시군 중 가장 높고, 경남 진주시 7.07%가 뒤를 이었습니다",
+          "source": "metrics.json",
+          "metric_id": "m_1392",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "6.85%",
+          "value": 6.85,
+          "context": ". 중앙 '26년 누적에서도 안동시가 6.85%로 1위인 반면 전",
+          "source": "metrics.json",
+          "metric_id": "m_1359",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "3.74%",
+          "value": 3.74,
+          "context": ".85%로 1위인 반면 전북 익산시는 3.74% 하락해 기타지방",
+          "source": "metrics.json",
+          "metric_id": "m_1230",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "14.07%",
+          "value": 14.07,
+          "context": "입니다. 7월 서울은 전년 동월 대비 14.07% 올랐는데, 전월",
+          "source": "metrics.json",
+          "metric_id": "m_1394",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "14.33%",
+          "value": 14.33,
+          "context": "월 대비 14.07% 올랐는데, 전월 14.33%보다 상승폭이 줄며",
+          "source": "metrics.json",
+          "metric_id": "m_1395",
+          "field": "compare_value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "1.55%",
+          "value": 1.55,
+          "context": "상단을 보시면 파란색 선인 노도강이 1.55%, 주황색 선인 강",
+          "source": "metrics.json",
+          "metric_id": "m_1406",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.43%",
+          "value": 0.43,
+          "context": "1.55%, 주황색 선인 강남3구가 0.43%로 회색 막대인 격",
+          "source": "metrics.json",
+          "metric_id": "m_0047",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "1.12%",
+          "value": 1.12,
+          "context": "43%로 회색 막대인 격차가 마이너스 1.12%포인트까지 벌어졌습",
+          "source": "metrics.json",
+          "metric_id": "m_0752",
+          "field": "value*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "0.65%",
+          "value": 0.65,
+          "context": "인트까지 벌어졌습니다. 전월 마이너스 0.65%포인트보다 더 확대",
+          "source": "metrics.json",
+          "metric_id": "m_0236",
+          "field": "delta_abs*100",
+          "context_match": false
+        },
+        {
+          "raw_text": "0.01%",
+          "value": 0.01,
+          "context": "개편안 발표 직후 강남구는 주간 기준 0.01% 상승에 그쳤고 송",
+          "source": "metrics.json",
+          "metric_id": "m_0740",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "7,742건",
+          "value": 7742.0,
+          "context": "관망 국면입니다. 우측 상단 거래량도 7,742건으로 전월 대비 감",
+          "source": "metrics.json",
+          "metric_id": "m_0025",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "433건",
+          "value": 433.0,
+          "context": "42건으로 전월 대비 감소했고 강남구 433건, 송파구 456건",
+          "source": "metrics.json",
+          "metric_id": "m_1430",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "456건",
+          "value": 456.0,
+          "context": "비 감소했고 강남구 433건, 송파구 456건, 서초구 294건",
+          "source": "metrics.json",
+          "metric_id": "m_1442",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "294건",
+          "value": 294.0,
+          "context": "433건, 송파구 456건, 서초구 294건으로 강남3구 모두",
+          "source": "metrics.json",
+          "metric_id": "m_1436",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "1,013호",
+          "value": 1013.0,
+          "context": "모두 줄었습니다. 중앙 하단 미분양은 1,013호인데 강남·서초·송",
+          "source": "metrics.json",
+          "metric_id": "m_1472",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "0호",
+          "value": 0.0,
+          "context": ",013호인데 강남·서초·송파는 모두 0호로, 미분양은 강남",
+          "source": "metrics.json",
+          "metric_id": "m_0043",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "0.15%",
+          "value": 0.15,
+          "context": "입니다. 7월 인천은 전년 동월 대비 0.15% 상승에 그쳐 서울",
+          "source": "metrics.json",
+          "metric_id": "m_1534",
+          "field": "delta_abs*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "14.07%",
+          "value": 14.07,
+          "context": "월 대비 0.15% 상승에 그쳐 서울 14.07%, 경기 5.31%",
+          "source": "metrics.json",
+          "metric_id": "m_1394",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "5.31%",
+          "value": 5.31,
+          "context": "상승에 그쳐 서울 14.07%, 경기 5.31%와 비교하면 사실상",
+          "source": "metrics.json",
+          "metric_id": "m_1645",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.04%",
+          "value": 0.04,
+          "context": "보합입니다. 중앙 상단 월간 지표는 0.04%로 전월 마이너스",
+          "source": "metrics.json",
+          "metric_id": "m_0188",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.09%",
+          "value": 0.09,
+          "context": "간 지표는 0.04%로 전월 마이너스 0.09%에서 상승 전환했지",
+          "source": "metrics.json",
+          "metric_id": "m_0045",
+          "field": "delta_abs",
+          "context_match": false
+        },
+        {
+          "raw_text": "0.15%",
+          "value": 0.15,
+          "context": "승 전환했지만, 파란색 선인 연수구가 0.15% 오른 반면 노란색",
+          "source": "metrics.json",
+          "metric_id": "m_0876",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.05%",
+          "value": 0.05,
+          "context": "5% 오른 반면 노란색 선인 남동구는 0.05% 내려 구별로 엇갈",
+          "source": "metrics.json",
+          "metric_id": "m_0876",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "3,075건",
+          "value": 3075.0,
+          "context": "로 엇갈렸습니다. 우측 상단 거래량은 3,075건으로 전월 2,68",
+          "source": "metrics.json",
+          "metric_id": "m_1557",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "2,684건",
+          "value": 2684.0,
+          "context": "상단 거래량은 3,075건으로 전월 2,684건보다 늘었으나 전년",
+          "source": "metrics.json",
+          "metric_id": "m_1558",
+          "field": "compare_value",
+          "context_match": false
+        },
+        {
+          "raw_text": "3,564건",
+          "value": 3564.0,
+          "context": "2,684건보다 늘었으나 전년 동월 3,564건보다는 적습니다.",
+          "source": "metrics.json",
+          "metric_id": "m_1559",
+          "field": "compare_value",
+          "context_match": false
+        },
+        {
+          "raw_text": "4,204호",
+          "value": 4204.0,
+          "context": "띄는 것은 중앙 하단 미분양입니다. 4,204호로 전월보다는 줄었",
+          "source": "metrics.json",
+          "metric_id": "m_1587",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "130.4%",
+          "value": 130.4,
+          "context": "월보다는 줄었지만 전년 동월 대비로는 130.4% 급증했고, 미추홀",
+          "source": "metrics.json",
+          "metric_id": "m_1589",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "864호",
+          "value": 864.0,
+          "context": "로는 130.4% 급증했고, 미추홀구 864호와 연수구 517호",
+          "source": "metrics.json",
+          "metric_id": "m_1599",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "517호",
+          "value": 517.0,
+          "context": "급증했고, 미추홀구 864호와 연수구 517호에 집중돼 있습니다",
+          "source": "metrics.json",
+          "metric_id": "m_1593",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "5.31%",
+          "value": 5.31,
+          "context": "입니다. 7월 경기는 전년 동월 대비 5.31% 올라 전월 4.6",
+          "source": "metrics.json",
+          "metric_id": "m_1930",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "4.62%",
+          "value": 4.62,
+          "context": "전년 동월 대비 5.31% 올라 전월 4.62%보다 상승폭이 확대",
+          "source": "metrics.json",
+          "metric_id": "m_0020",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "1.84%",
+          "value": 1.84,
+          "context": "상단을 보시면 파란색 선인 수원시가 1.84%로 가장 높고 용인",
+          "source": "metrics.json",
+          "metric_id": "m_0890",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "1.50%",
+          "value": 1.5,
+          "context": "원시가 1.84%로 가장 높고 용인시 1.50%, 성남시 1.39",
+          "source": "metrics.json",
+          "metric_id": "m_0888",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "1.39%",
+          "value": 1.39,
+          "context": "가장 높고 용인시 1.50%, 성남시 1.39% 순입니다. 우측",
+          "source": "metrics.json",
+          "metric_id": "m_0886",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "19,594건",
+          "value": 19594.0,
+          "context": "39% 순입니다. 우측 상단 거래량은 19,594건으로 전월 대비 1",
+          "source": "metrics.json",
+          "metric_id": "m_1681",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "14.8%",
+          "value": 14.8,
+          "context": "거래량은 19,594건으로 전월 대비 14.8% 늘었습니다. 다만",
+          "source": "metrics.json",
+          "metric_id": "m_1682",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "890건",
+          "value": 890.0,
+          "context": "14.8% 늘었습니다. 다만 성남시는 890건으로 전년 동월 1",
+          "source": "metrics.json",
+          "metric_id": "m_1699",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "1,838건",
+          "value": 1838.0,
+          "context": "다만 성남시는 890건으로 전년 동월 1,838건에서, 과천시는 4",
+          "source": "metrics.json",
+          "metric_id": "m_1701",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "43건",
+          "value": 43.0,
+          "context": "전년 동월 1,838건에서, 과천시는 43건으로 전년 동월 1",
+          "source": "metrics.json",
+          "metric_id": "m_1705",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "146건",
+          "value": 146.0,
+          "context": "에서, 과천시는 43건으로 전년 동월 146건에서 급감해 규제",
+          "source": "metrics.json",
+          "metric_id": "m_1707",
+          "field": "compare_value",
+          "context_match": true
+        },
+        {
+          "raw_text": "13,553호",
+          "value": 13553.0,
+          "context": "축된 모습입니다. 중앙 하단 미분양은 13,553호로 2개월 연속 늘",
+          "source": "metrics.json",
+          "metric_id": "m_1717",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "22.2%",
+          "value": 22.2,
+          "context": "2개월 연속 늘었고 전년 동월 대비 22.2% 많습니다. 미분양",
+          "source": "metrics.json",
+          "metric_id": "m_1719",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "48.7%",
+          "value": 48.7,
+          "context": "기준 두 지역이 경기도 전체 미분양의 48.7%를 차지했습니다.",
+          "source": "search.json",
+          "topic": "경기 거래량 증가와 미분양 동반 증가의 지역 내 양극화",
+          "field": "findings"
+        },
+        {
+          "raw_text": "0.12%",
+          "value": 0.12,
+          "context": "입니다. 7월 부산은 전년 동월 대비 0.12% 올라 상승 전환했",
+          "source": "metrics.json",
+          "metric_id": "m_1807",
+          "field": "delta_abs*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.01%",
+          "value": 0.01,
+          "context": "입니다. 다만 중앙 상단 월간 지표는 0.01% 하락으로 4개월",
+          "source": "metrics.json",
+          "metric_id": "m_1905",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.08%",
+          "value": 0.08,
+          "context": "이너스입니다. 파란색 선인 해운대구가 0.08% 오른 반면 사하구",
+          "source": "metrics.json",
+          "metric_id": "m_1068",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.10%",
+          "value": 0.1,
+          "context": "대구가 0.08% 오른 반면 사하구는 0.10% 내려, 연간 지표",
+          "source": "metrics.json",
+          "metric_id": "m_1068",
+          "field": "value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "3,107건",
+          "value": 3107.0,
+          "context": "지는 않았습니다. 우측 상단 거래량은 3,107건으로 전월 대비 6",
+          "source": "metrics.json",
+          "metric_id": "m_1817",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "6.0%",
+          "value": 6.0,
+          "context": "거래량은 3,107건으로 전월 대비 6.0% 늘었습니다. 중앙",
+          "source": "metrics.json",
+          "metric_id": "m_0008",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "8,071호",
+          "value": 8071.0,
+          "context": "0% 늘었습니다. 중앙 하단 미분양은 8,071호로 2개월 연속 줄",
+          "source": "metrics.json",
+          "metric_id": "m_1853",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "50.2%",
+          "value": 50.2,
+          "context": "월 연속 줄었지만 전년 동월 대비로는 50.2% 많은 수준입니다.",
+          "source": "metrics.json",
+          "metric_id": "m_1855",
+          "field": "delta_pct",
+          "context_match": false
+        },
+        {
+          "raw_text": "223호",
+          "value": 223.0,
+          "context": "50.2% 많은 수준입니다. 수영구는 223호로 9개월 연속 감",
+          "source": "metrics.json",
+          "metric_id": "m_1865",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "838호",
+          "value": 838.0,
+          "context": "9개월 연속 감소한 반면 해운대구는 838호로 전월보다 10.",
+          "source": "metrics.json",
+          "metric_id": "m_1859",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "10.7%",
+          "value": 10.7,
+          "context": "반면 해운대구는 838호로 전월보다 10.7% 늘어 지역 안에서",
+          "source": "metrics.json",
+          "metric_id": "m_1860",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "484호",
+          "value": 484.0,
+          "context": "하단 청약결과를 보시면 7월 일반공급 484호에 1순위 청약자가",
+          "source": "metrics.json",
+          "metric_id": "m_0703",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "11명",
+          "value": 11.0,
+          "context": "일반공급 484호에 1순위 청약자가 11명에 그쳐 경쟁률은",
+          "source": "metrics.json",
+          "metric_id": "m_0704",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.02대",
+          "value": 0.02,
+          "context": "순위 청약자가 11명에 그쳐 경쟁률은 0.02대1로 보유 데이터",
+          "source": "metrics.json",
+          "metric_id": "m_0705",
+          "field": "value",
+          "context_match": true
+        },
+        {
+          "raw_text": "3.0대",
+          "value": 3.0,
+          "context": "터 전 기간 최저였습니다. 전년 동월 3.0대1과 비교하면 청약",
+          "source": "metrics.json",
+          "metric_id": "m_0359",
+          "field": "delta_abs",
+          "context_match": false
+        },
+        {
+          "raw_text": "20대",
+          "value": 20.0,
+          "context": "다. 5월 전국 지수는 331.02, 20대 도시 지수는 34",
+          "source": "metrics.json",
+          "metric_id": "m_0688",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "1.6%",
+          "value": 1.6,
+          "context": "지수는 343.04로 전년 동월 대비 1.6% 상승에 그쳤습니다",
+          "source": "metrics.json",
+          "metric_id": "m_1967",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "0.05%",
+          "value": 0.05,
+          "context": "하단 월간 지표를 보시면 전국 지수는 0.05% 하락해 3개월 연",
+          "source": "metrics.json",
+          "metric_id": "m_0230",
+          "field": "compare_value*100",
+          "context_match": true
+        },
+        {
+          "raw_text": "6.5%",
+          "value": 6.5,
+          "context": "다. 5월 30년 만기 모기지 금리가 6.5%까지 오르면서 차입",
+          "source": "metrics.json",
+          "metric_id": "m_0617",
+          "field": "value",
+          "context_match": false
+        },
+        {
+          "raw_text": "9.7%",
+          "value": 9.7,
+          "context": "25년 12월 234.8로 전년 대비 9.7% 올랐고, 오사카부",
+          "source": "metrics.json",
+          "metric_id": "m_1955",
+          "field": "delta_pct",
+          "context_match": true
+        },
+        {
+          "raw_text": "13.0%",
+          "value": 13.0,
+          "context": "올랐고, 오사카부 맨션은 233.1로 13.0% 상승해 도쿄를 앞",
+          "source": "metrics.json",
+          "metric_id": "m_0221",
+          "field": "value",
+          "context_match": false
+        }
+      ],
+      "unmatched": []
+    }
+  ],
+  "passed": true,
+  "unmatched_numbers": []
+}
