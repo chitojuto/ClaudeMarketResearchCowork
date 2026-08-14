@@ -439,7 +439,7 @@ MarketAnalysisAgent/
 3. 필요 시 `01_analysis.md` / `02_search.md` / `03_summary.md` 오버라이드 작성 (불필요하면 삭제해도 됨)
 4. `config/markets.json` 에 항목 1개 추가 (`id`, `dir`, `file_prefix`, `label`)
 5. 파일명 prefix 를 팀에 공지
-6. 마스터 폴더에 반영 후 부서원에게 전파
+6. 마스터 폴더에 반영 후 부서원에게 전파ㄴ
 
 ---
 
@@ -459,3 +459,70 @@ MarketAnalysisAgent/
 | Entra ID MFA + Streamlit Authenticator | 사내 PC 계정 + Cowork 로그인 |
 
 
+## 14. Git push(외부망)
+
+새로운 cmd 창에서 기존 깃허브 저장소에 로컬 폴더를 새 브랜치로 올리는 전체 과정입니다. 괄호 `[...]`로 표시된 부분은 실제 경로와 주소로 변경하여 입력해 주시면 됩니다.
+
+1. **로컬 폴더로 이동:**
+```bash
+cd [해당 로컬 폴더의 전체 경로]
+
+```
+
+예: `cd C:\Users\Username\Documents\housing_project`
+
+
+2. **Git 저장소 초기화:**
+```bash
+git init
+
+```
+
+해당 폴더를 Git 저장소로 만듭니다. (이미 `git init`이 되어있는 폴더더라도 이 명령어를 다시 입력하는 것은 안전합니다.)
+
+
+3. **원격 깃허브 레포지토리 연결:**
+```bash
+git remote add origin [깃허브 레포지토리 주소]
+
+```
+
+예: `git remote add origin [https://github.com/Username/repo-name.git](https://github.com/Username/repo-name.git)`
+
+*참고: 만약 `error: remote origin already exists.` 에러가 발생한다면 이미 레포지토리가 연결된 상태이므로 무시하고 다음 단계로 넘어가시면 됩니다.*
+
+
+4. **새 브랜치 생성 및 이동:**
+```bash
+git checkout -b housing_test_08_Aug_2
+
+```
+
+`housing_test_08_Aug_2`라는 브랜치를 새로 생성함과 동시에 해당 브랜치로 전환합니다.
+
+
+5. **모든 파일 추가 (Staging):**
+```bash
+git add .
+
+```
+
+현재 폴더에 있는 모든 파일과 변경사항을 업로드할 준비 상태로 만듭니다.
+
+
+6. **커밋 (Commit) 생성:**
+```bash
+git commit -m "Add housing test files to new branch"
+
+```
+
+변경사항을 확정합니다. 큰따옴표 안의 메시지는 작업 내용을 알아보기 쉽게 자유롭게 수정하시면 됩니다.
+
+
+7. **깃허브로 푸시 (Push):**
+```bash
+git push -u origin housing_test_08_Aug_2
+
+```
+
+로컬에 생성한 새 브랜치와 파일들을 깃허브 저장소로 최종 업로드합니다.
