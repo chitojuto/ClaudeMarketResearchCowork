@@ -483,7 +483,7 @@ git init
 
 3. **원격 깃허브 레포지토리 연결:**
 ```bash
-git remote add origin [깃허브 레포지토리 주소]
+git remote add origin https://github.com/chitojuto/ClaudeMarketResearchCowork.git
 
 ```
 
